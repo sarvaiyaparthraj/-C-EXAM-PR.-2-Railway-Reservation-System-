@@ -6,8 +6,9 @@ It allows users to manage train records through a simple menu-driven interface.
 ---
 
 ## 🔗 Project Link
+GDB LINK   https://onlinegdb.com/a5DoJcvcM
 
-🔗 [View on GitHub](https://github.com/your-username/your-repo-name)
+
 
 ---
 
